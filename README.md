@@ -1,2 +1,17 @@
-# Pokemon-card-Generator
-Pokemon-card-Generator
+
+# The-Pokémon
+
+Design and implement an application that display Pokémon Cards.
+
+- user comes to site and enter number of cards and select category of Pokémon.
+
+take category and no of Pokémon, use API and render.
+
+
+- refer this: https://pokeapi.co/
+- use this `https://pokeapi.co/api/v2/pokemon/${id}` api to get the pokemon data by id.
+
+
+
+
+
